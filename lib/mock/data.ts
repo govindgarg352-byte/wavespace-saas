@@ -1,0 +1,106 @@
+import { Order, Profile, Notification } from "@/types"
+
+export const mockProfile: Profile = {
+  id: "user-1",
+  full_name: "Shahid Miah",
+  company: "Wavespace",
+  avatar_url: "https://ui-avatars.com/api/?name=Shahid+Miah&background=random",
+  created_at: new Date().toISOString(),
+}
+
+export const mockOrders: Order[] = [
+  {
+    id: "ord-1",
+    user_id: "user-1",
+    title: "Q3 Marketing Blog Post",
+    content_type: "blog_post",
+    word_count: 1500,
+    status: "in_progress",
+    priority: "high",
+    target_audience: "Marketing Managers",
+    brief: "Discuss the upcoming trends in SaaS marketing for Q3.",
+    keywords: ["SaaS", "Marketing", "Q3 Trends"],
+    deadline: new Date(Date.now() + 86400000 * 3).toISOString(), // +3 days
+    created_at: new Date(Date.now() - 86400000 * 2).toISOString(),
+    updated_at: new Date(Date.now() - 86400000 * 2).toISOString(),
+  },
+  {
+    id: "ord-2",
+    user_id: "user-1",
+    title: "New Product Landing Page Copy",
+    content_type: "landing_page",
+    word_count: 800,
+    status: "review",
+    priority: "urgent",
+    target_audience: "Enterprise Customers",
+    brief: "High converting copy for our new enterprise tier.",
+    keywords: ["Enterprise", "B2B", "Scale"],
+    deadline: new Date(Date.now() + 86400000 * 1).toISOString(),
+    created_at: new Date(Date.now() - 86400000 * 5).toISOString(),
+    updated_at: new Date(Date.now() - 86400000 * 1).toISOString(),
+  },
+  {
+    id: "ord-3",
+    user_id: "user-1",
+    title: "Welcome Email Sequence",
+    content_type: "email_sequence",
+    word_count: 1200,
+    status: "completed",
+    priority: "medium",
+    target_audience: "New Signups",
+    brief: "5-part email series for onboarding.",
+    keywords: ["Welcome", "Onboarding"],
+    deadline: new Date(Date.now() - 86400000 * 5).toISOString(),
+    created_at: new Date(Date.now() - 86400000 * 15).toISOString(),
+    updated_at: new Date(Date.now() - 86400000 * 6).toISOString(),
+  },
+  {
+    id: "ord-4",
+    user_id: "user-1",
+    title: "SEO Competitor Analysis",
+    content_type: "whitepaper",
+    word_count: 3000,
+    status: "draft",
+    priority: "low",
+    target_audience: "SEO Specialists",
+    brief: "Detailed breakdown of top 3 competitors.",
+    keywords: ["SEO", "Competitor", "Analysis"],
+    deadline: new Date(Date.now() + 86400000 * 14).toISOString(),
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: "ord-5",
+    user_id: "user-1",
+    title: "Instagram Q2 Posts",
+    content_type: "social_post",
+    word_count: 500,
+    status: "pending_review",
+    priority: "medium",
+    target_audience: "Millennials",
+    brief: "10 posts for Q2 campaign.",
+    keywords: ["Social", "Q2"],
+    deadline: new Date(Date.now() + 86400000 * 5).toISOString(),
+    created_at: new Date(Date.now() - 86400000 * 1).toISOString(),
+    updated_at: new Date(Date.now() - 86400000 * 1).toISOString(),
+  }
+]
+
+export const mockNotifications: Notification[] = [
+  {
+    id: "notif-1",
+    user_id: "user-1",
+    title: "Order Completed",
+    message: "Your Welcome Email Sequence is ready.",
+    is_read: false,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: "notif-2",
+    user_id: "user-1",
+    title: "Revision Request Received",
+    message: "We've received your notes for the Landing Page.",
+    is_read: true,
+    created_at: new Date(Date.now() - 86400000).toISOString(),
+  }
+]
