@@ -6,7 +6,7 @@
 
 Built with **Next.js 14** · **Supabase** · **Tailwind CSS** · **Framer Motion**
 
-[Live Demo](https://wavespace.netlify.app) · [Report Bug](https://github.com/issues)
+[Live Demo](https://wavespace-1784698704.netlify.app/) · [Report Bug](https://github.com/issues)
 
 </div>
 
