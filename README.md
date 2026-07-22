@@ -132,10 +132,6 @@ npm run build
 
 Security headers are configured in both `netlify.toml` and `next.config.mjs`.
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ---
 
 <div align="center">
